@@ -1,0 +1,1044 @@
+{
+  "arquivos": [
+    {
+      "chave": "mata-0",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-0.webp",
+      "origem": "https://www.inaturalist.org/observations/375698848",
+      "bytes": 22666,
+      "sha256": "9668a7a3a524b37e220ab71bc0801448692ab1f9b450645839acbc16dfdceb48"
+    },
+    {
+      "chave": "mata-0",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-0-casca.webp",
+      "origem": "https://www.inaturalist.org/observations/375698848",
+      "bytes": 111724,
+      "sha256": "de371968c1357f8ed856d6c77a20f8ef5b3a70cfc99118d3a9275756928fa8a4"
+    },
+    {
+      "chave": "mata-0",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-0-normal.webp",
+      "origem": "https://www.inaturalist.org/observations/375698848",
+      "bytes": 4014,
+      "sha256": "06b6185272411473a7fcf0db3a847aa909a89d62fd2739dca859794526788d2d"
+    },
+    {
+      "chave": "mata-2",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-2.webp",
+      "origem": "https://www.inaturalist.org/observations/364268966",
+      "bytes": 41436,
+      "sha256": "1909bf493c485e945f2bd7c08fe362a6458dbd4a66f9d82892e31d33d987c658"
+    },
+    {
+      "chave": "mata-2",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-2-casca.webp",
+      "origem": "https://www.inaturalist.org/observations/290406990",
+      "bytes": 141862,
+      "sha256": "e1522595128ad09086778d7c72ec9cce75167c3bf3b196955cdc0a1f07f42a74"
+    },
+    {
+      "chave": "mata-2",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-2-normal.webp",
+      "origem": "https://www.inaturalist.org/observations/290406990",
+      "bytes": 6762,
+      "sha256": "fe08735e4aa22a4fe9f94057e039b5806b131b9245dff9b3da49f559cb07c961"
+    },
+    {
+      "chave": "mata-4",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-4.webp",
+      "origem": "https://commons.wikimedia.org/wiki/File:Starr_080103-1160_Syagrus_romanzoffiana.jpg",
+      "bytes": 4818,
+      "sha256": "fdd93f7b938ba8e54dfe17c4280695e107612eac1344efabf468d6da8915e9cd"
+    },
+    {
+      "chave": "mata-4",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-4-casca.webp",
+      "origem": "https://www.inaturalist.org/observations/317068892",
+      "bytes": 341564,
+      "sha256": "3ac8bd08882edcbf857ccf9ab88ef3a6635220cde225524cd9b899ceff9b3d48"
+    },
+    {
+      "chave": "mata-4",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-4-normal.webp",
+      "origem": "https://www.inaturalist.org/observations/317068892",
+      "bytes": 30858,
+      "sha256": "80c9593d4ee3d3b9ca8f2d8013a3db36894ec7bd1892105de798101ef1cd632e"
+    },
+    {
+      "chave": "mata-15",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-15.webp",
+      "origem": "https://www.inaturalist.org/observations/245154221",
+      "bytes": 50730,
+      "sha256": "89211f33bb0137c0114fa9a2e66afe51964eb4119f4ab9bb3e86cbf1ae820bec"
+    },
+    {
+      "chave": "mata-15",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-15-casca.webp",
+      "origem": "https://www.inaturalist.org/observations/245205182",
+      "bytes": 367092,
+      "sha256": "d7732cf40144cf8f1d03bbd38a0a95279aabcdd130c71fe55b7d8477112adf0e"
+    },
+    {
+      "chave": "mata-15",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-15-normal.webp",
+      "origem": "https://www.inaturalist.org/observations/245205182",
+      "bytes": 32824,
+      "sha256": "3a2fa50659b5b82ce53427903bde1c2ba6063267cfc379358dc124ad90380475"
+    },
+    {
+      "chave": "mata-16",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-16.webp",
+      "origem": "https://commons.wikimedia.org/wiki/File:Starr-180312-0944-Schinus_terebinthifolius-leaves-Kahikinui-Maui_%2839430441520%29.jpg",
+      "bytes": 11612,
+      "sha256": "275641384d48908c00b405eead472587d4a63e82dff7888eadec71b1a962053c"
+    },
+    {
+      "chave": "mata-16",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-16-casca.webp",
+      "origem": "https://commons.wikimedia.org/wiki/File:Schinus_terebinthifolius_stem.jpg",
+      "bytes": 361174,
+      "sha256": "8eedff1509568a2ba7efb2d93d1ee6642865ca822a928ee8958e700b82e93dda"
+    },
+    {
+      "chave": "mata-16",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-16-normal.webp",
+      "origem": "https://commons.wikimedia.org/wiki/File:Schinus_terebinthifolius_stem.jpg",
+      "bytes": 32254,
+      "sha256": "79927ab13eaa8e85bda6036306e11b9463a7c667825c0be85a318dbb24588276"
+    },
+    {
+      "chave": "mata-17",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-17.webp",
+      "origem": "https://commons.wikimedia.org/wiki/File:Starr-080610-8162-Eugenia_uniflora-flower_buds_and_young_red_leaves-Cable_Company_buildings_Sand_Island-Midway_Atoll_%2824918858535%29.jpg",
+      "bytes": 17732,
+      "sha256": "a6c9dfcd9c3cff6780cc117127bfabf0c7c355f75ea3bf87c85270f0cdd46845"
+    },
+    {
+      "chave": "mata-17",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-17-casca.webp",
+      "origem": "https://www.inaturalist.org/observations/407825510",
+      "bytes": 62938,
+      "sha256": "070f9ac05f8704e9d52ac0067315d964159769a1c865d04817f5530da2869291"
+    },
+    {
+      "chave": "mata-17",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-17-normal.webp",
+      "origem": "https://www.inaturalist.org/observations/407825510",
+      "bytes": 17236,
+      "sha256": "5424b392524eef0834e72704fdfcfbb2f9e51c4a2075aa4193e62c265e688346"
+    },
+    {
+      "chave": "mata-18",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-18.webp",
+      "origem": "https://commons.wikimedia.org/wiki/File:Starr-110307-2613-Psidium_cattleianum-leaves-Kula_Botanical_Garden-Maui_%2825078408125%29.jpg",
+      "bytes": 7398,
+      "sha256": "f11a67753a32b132b524ed257a46fae8b01f48894a35b46150a72d3c8e7fcd46"
+    },
+    {
+      "chave": "mata-18",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-18-casca.webp",
+      "origem": "https://www.inaturalist.org/observations/335091049",
+      "bytes": 105632,
+      "sha256": "db78c58e129654fb0f1d12fae52589732fb3a0738713340b014a73a4a0bfa7a7"
+    },
+    {
+      "chave": "mata-18",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-18-normal.webp",
+      "origem": "https://www.inaturalist.org/observations/335091049",
+      "bytes": 29974,
+      "sha256": "37a6069b0936949d9aad07944764157f53ef235819134e190685bf5873cc5e6f"
+    },
+    {
+      "chave": "mata-19",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-19.webp",
+      "origem": "https://commons.wikimedia.org/wiki/File:Euterpe_edulis.jpg",
+      "bytes": 1210,
+      "sha256": "5278898482e00658578a1eeeaec24c2bdf1e08f1947ab037223a0c9a783fbd8e"
+    },
+    {
+      "chave": "mata-19",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-19-casca.webp",
+      "origem": "https://www.inaturalist.org/observations/278880067",
+      "bytes": 328320,
+      "sha256": "976d47c380831b5091a73f3a21bb8487a9b51904bbc012903ae9c56a986597a3"
+    },
+    {
+      "chave": "mata-19",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-19-normal.webp",
+      "origem": "https://www.inaturalist.org/observations/278880067",
+      "bytes": 25876,
+      "sha256": "435936eb8bc37490b6635553cedecc184d69b6237f36f09f85701651c8995648"
+    },
+    {
+      "chave": "mata-25",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-25.webp",
+      "origem": "https://www.inaturalist.org/observations/268415618",
+      "bytes": 43116,
+      "sha256": "94828d1e2668bbe9cd173fda68728bb0fdabc4f96ce6c4810fa9096acdf0cddf"
+    },
+    {
+      "chave": "mata-25",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-25-casca.webp",
+      "origem": "https://www.inaturalist.org/observations/149450440",
+      "bytes": 131996,
+      "sha256": "13a8d7fe227b6ab8c532d6a7f29aa8d48055965ebb3c0c1ac9b597196c631d89"
+    },
+    {
+      "chave": "mata-25",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-25-normal.webp",
+      "origem": "https://www.inaturalist.org/observations/149450440",
+      "bytes": 33722,
+      "sha256": "4e8670a868cbbfc0880982f950cb03c3e3912cf3453a080f332671b36a54a9d3"
+    },
+    {
+      "chave": "mata-26",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-26.webp",
+      "origem": "https://www.inaturalist.org/observations/337870159",
+      "bytes": 45982,
+      "sha256": "1955ce87cdadb4455c648c000393e977a373e4496899b9f41c22c166fb6b9c35"
+    },
+    {
+      "chave": "mata-26",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-26-casca.webp",
+      "origem": "https://commons.wikimedia.org/wiki/File:Flickr_-_Jo%C3%A3o_de_Deus_Medeiros_-_Inga_edulis_%281%29.jpg",
+      "bytes": 69658,
+      "sha256": "850ff0d907d3bf69fc51db2b7a2f499fff4f6b30c3fda72d570944e80cd29194"
+    },
+    {
+      "chave": "mata-26",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-26-normal.webp",
+      "origem": "https://commons.wikimedia.org/wiki/File:Flickr_-_Jo%C3%A3o_de_Deus_Medeiros_-_Inga_edulis_%281%29.jpg",
+      "bytes": 25248,
+      "sha256": "263f4157fea69e3c4f8015d9117ea04179b09c0c4c40568caae06632d94d63ad"
+    },
+    {
+      "chave": "mata-27",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-27.webp",
+      "origem": "https://www.inaturalist.org/observations/342964994",
+      "bytes": 36434,
+      "sha256": "63a3f038a695497aff411df4e1ca9c42c7c95feaf8d32ecb2ceeaf031c5e309f"
+    },
+    {
+      "chave": "mata-27",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-27-casca.webp",
+      "origem": "https://www.inaturalist.org/observations/221468046",
+      "bytes": 148968,
+      "sha256": "ad07a93c36debecc0cd0fe9f8ab2dd8f6322b713403efc1125e0431b00046cca"
+    },
+    {
+      "chave": "mata-27",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-27-normal.webp",
+      "origem": "https://www.inaturalist.org/observations/221468046",
+      "bytes": 34546,
+      "sha256": "af666dc5a1ab9faa67a470e2585fa127cb627e88096d135c663bfd766c27c4a5"
+    },
+    {
+      "chave": "mata-28",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-28.webp",
+      "origem": "https://www.inaturalist.org/observations/412816888",
+      "bytes": 61790,
+      "sha256": "30a6a6c1fc53568418d3201dec17214ed66ab11d1e4c5eb69a5ae6beb009eea5"
+    },
+    {
+      "chave": "mata-28",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-28-casca.webp",
+      "origem": "texturas-originais.mjs",
+      "bytes": 88468,
+      "sha256": "20a0efa1977b5c6f1b03449b1904a8b5ba224305414d97877f692bf6cbebc379"
+    },
+    {
+      "chave": "mata-28",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-28-normal.webp",
+      "origem": "texturas-originais.mjs",
+      "bytes": 16658,
+      "sha256": "bca79cf1ef284f1a38473c65d9d4243a9c824b749018dcc0e34813fd7d5672e5"
+    },
+    {
+      "chave": "mata-29",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-29.webp",
+      "origem": "texturas-originais.mjs",
+      "bytes": 43940,
+      "sha256": "1013114fd45e07fb2fddf7f6c1c5b643f90341324081fc2cb54abd8451844cf2"
+    },
+    {
+      "chave": "mata-30",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-30.webp",
+      "origem": "https://www.inaturalist.org/observations/255354201",
+      "bytes": 7056,
+      "sha256": "40726a44abed58c69d73d38539c09d0b084b5e7b499980335252eeeb6bdd6722"
+    },
+    {
+      "chave": "mata-30",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-30-casca.webp",
+      "origem": "texturas-originais.mjs",
+      "bytes": 89244,
+      "sha256": "5d4618b3eb2686b849c8bd3843cc225b9adb03291b415bd13c511cabdf9a6ae0"
+    },
+    {
+      "chave": "mata-30",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-30-normal.webp",
+      "origem": "texturas-originais.mjs",
+      "bytes": 19222,
+      "sha256": "febeac9902218a2f4e9b267f6414969ef2f6fc0eebc07f1b0f96757ab4e2cd92"
+    },
+    {
+      "chave": "mata-31",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-31.webp",
+      "origem": "texturas-originais.mjs",
+      "bytes": 42910,
+      "sha256": "2e72227e04fc995066cc651162c30a5146b93ad3f07f4bbf702f828cdc1c24b2"
+    },
+    {
+      "chave": "mata-31",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-31-casca.webp",
+      "origem": "https://www.inaturalist.org/observations/260564340",
+      "bytes": 101816,
+      "sha256": "6a8afede31f90a9f4f2144b648c06d1b71427a1a2dd5a1742193780ef8cd0f33"
+    },
+    {
+      "chave": "mata-31",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-31-normal.webp",
+      "origem": "https://www.inaturalist.org/observations/260564340",
+      "bytes": 32336,
+      "sha256": "ce600cffe6e95481a60d51b3de10ae5d04a91b63d9f66c186d3fb4ffe20cccae"
+    },
+    {
+      "chave": "guia-201",
+      "tipo": "folha",
+      "arquivo": "texturas/guia-201.webp",
+      "origem": "https://www.gbif.org/occurrence/4977441278",
+      "bytes": 48368,
+      "sha256": "6af1f4992f4808cdf8226daa63b0f31301b669526d60da944dd0a879c34b37c3"
+    },
+    {
+      "chave": "guia-202",
+      "tipo": "folha",
+      "arquivo": "texturas/guia-202.webp",
+      "origem": "https://commons.wikimedia.org/wiki/File:Nidularium_innocentii_-_Fabr%C3%ADcio_Mil_Homens_Riella_-_554935894.jpeg",
+      "bytes": 15686,
+      "sha256": "c2c009b620286997e7533358a7b80e9980511757f14ec2f12e56944d2cfa54c9"
+    },
+    {
+      "chave": "guia-203",
+      "tipo": "folha",
+      "arquivo": "texturas/guia-203.webp",
+      "origem": "https://commons.wikimedia.org/wiki/File:Vriesea_carinata_-_Fabr%C3%ADcio_Mil_Homens_Riella_-_554934800.jpeg",
+      "bytes": 6624,
+      "sha256": "6a1a32dd990bc637518fd4b77d177718fba9999e807f92e98caa1227ede46e9b"
+    },
+    {
+      "chave": "guia-204",
+      "tipo": "folha",
+      "arquivo": "texturas/guia-204.webp",
+      "origem": "https://www.inaturalist.org/observations/421360114",
+      "bytes": 17356,
+      "sha256": "f234d9dc6daf2e0311a133f05b48a1b5731eb5b035650d6ec0e9bfd5d64e9e45"
+    },
+    {
+      "chave": "guia-205",
+      "tipo": "folha",
+      "arquivo": "texturas/guia-205.webp",
+      "origem": "https://www.inaturalist.org/observations/213367091",
+      "bytes": 12714,
+      "sha256": "1bbb79b29acba0db33cfca3917d69b63e7d1c66de4799e1ab4c016b805842379"
+    },
+    {
+      "chave": "guia-206",
+      "tipo": "folha",
+      "arquivo": "texturas/guia-206.webp",
+      "origem": "https://www.inaturalist.org/observations/333171480",
+      "bytes": 16256,
+      "sha256": "084fb2d9bfa63cf8ef608a12de49cf936244eabd685101b5b26b59c10fbfc4bc"
+    },
+    {
+      "chave": "guia-207",
+      "tipo": "folha",
+      "arquivo": "texturas/guia-207.webp",
+      "origem": "https://www.inaturalist.org/observations/102321790",
+      "bytes": 26454,
+      "sha256": "0c5343a9aa4a3920b4aafebd7c20ba45fd8af483a3f12fe3d800f9b8f8bc532d"
+    },
+    {
+      "chave": "mata-32",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-32.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/358903640/original.jpeg",
+      "bytes": 13662,
+      "sha256": "f8af0b486094a251485ba968262c6de10f6a607d303139caf0a9d730c4dd704c"
+    },
+    {
+      "chave": "mata-32",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-32-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/358903640/original.jpeg",
+      "bytes": 31610,
+      "sha256": "701ff1e703362e3a4ab3d057f4b9b831f4475baf9e057545e4706888f03ca2e5"
+    },
+    {
+      "chave": "mata-32",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-32-casca.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/434454571/original.jpeg",
+      "bytes": 86184,
+      "sha256": "509dd41dd8cded5e7113a2a9ee502847a12f4d6f03db2a6c9b9e5fd3dd9b2a18"
+    },
+    {
+      "chave": "mata-32",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-32-normal.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/434454571/original.jpeg",
+      "bytes": 61788,
+      "sha256": "a79091970b85b62b67be4e02afaa3386c8cc122db9659b3f9c1a7a45ecf34c3e"
+    },
+    {
+      "chave": "mata-33",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-33.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/628223474/original.jpg",
+      "bytes": 20590,
+      "sha256": "21cb9b138e70c7a5748b201d1b54f4bccce89c198dd7691ac54bf08be7211756"
+    },
+    {
+      "chave": "mata-33",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-33-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/628223474/original.jpg",
+      "bytes": 42590,
+      "sha256": "3667495b4fe6f604df9abb9c7b2408820c3b7415ddaf9ff68bf154642ad96b0d"
+    },
+    {
+      "chave": "mata-33",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-33-casca.webp",
+      "origem": "casca-sintetica.mjs",
+      "bytes": 94536,
+      "sha256": "38d75e351826a480278d92c09c8c789e5b20233f8d8ce8cab2659a10cd5c188d"
+    },
+    {
+      "chave": "mata-33",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-33-normal.webp",
+      "origem": "casca-sintetica.mjs",
+      "bytes": 57904,
+      "sha256": "702f3d79f107d40d7060507b4c43c4d44d37314055718fff626d5c65f54c5fd9"
+    },
+    {
+      "chave": "mata-34",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-34.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/465704376/original.jpeg",
+      "bytes": 4506,
+      "sha256": "6c807af42302e4094651baf46267a4b873d60be969d79d2c2d1036c868611b83"
+    },
+    {
+      "chave": "mata-34",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-34-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/465704376/original.jpeg",
+      "bytes": 25360,
+      "sha256": "06480dbd406c543f67a8ba544464a555c589ef771f7728ecc7768645ecae8b8f"
+    },
+    {
+      "chave": "mata-34",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-34-casca.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/372429963/original.jpeg",
+      "bytes": 117988,
+      "sha256": "1fa781cbe5bea84a516d98fdbd22c7abc1222816002265228a947c4a89dcb057"
+    },
+    {
+      "chave": "mata-34",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-34-normal.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/372429963/original.jpeg",
+      "bytes": 95592,
+      "sha256": "a82c1f98931997a8b25096eddef72d36ddbb271e9f05da7bde66826c748ee8c1"
+    },
+    {
+      "chave": "mata-35",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-35.webp",
+      "origem": "https://jbrj-public-img.s3-sa-east-1.amazonaws.com/JPG/rbr/rbr/0/4/61/0/rbr00046100.jpg",
+      "bytes": 14212,
+      "sha256": "6aa7ab979ac8ede8f4a36e60579011167b3b3539c74feea56b2d9f70bd72b520"
+    },
+    {
+      "chave": "mata-35",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-35-ramagem.webp",
+      "origem": "https://jbrj-public-img.s3-sa-east-1.amazonaws.com/JPG/rbr/rbr/0/4/61/0/rbr00046100.jpg",
+      "bytes": 27162,
+      "sha256": "12ba821ce63a78fc5de8fc830a3d08e1b60a94179cba96f248c140fe3470a523"
+    },
+    {
+      "chave": "mata-35",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-35-casca.webp",
+      "origem": "cascas-regionais.mjs",
+      "bytes": 79686,
+      "sha256": "f3594f9ab060c0f87ad43c33ae5701b2f1ea8382afac1c93872b6d6145555d82"
+    },
+    {
+      "chave": "mata-35",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-35-normal.webp",
+      "origem": "cascas-regionais.mjs",
+      "bytes": 51974,
+      "sha256": "f792505daa5d745d6eb83b43ce76b3b5507c3ca039756a13d8212a193134fb65"
+    },
+    {
+      "chave": "mata-36",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-36.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/236874847/original.jpeg",
+      "bytes": 5962,
+      "sha256": "dbfaf2641d351c8bbde3b51a3d45208fa52f545522c79d88364bbf581580724f"
+    },
+    {
+      "chave": "mata-36",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-36-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/236874847/original.jpeg",
+      "bytes": 30378,
+      "sha256": "5b081ecb5aa99fd58768c5119a3112addacd2b841058b7387a7697510b4ca3c4"
+    },
+    {
+      "chave": "mata-36",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-36-casca.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/368809280/original.jpeg",
+      "bytes": 111250,
+      "sha256": "21d7912e4f4bd9bd17f7b72798a73e7ed6a24c7b5f6ded323bf16ed0bd67a9e8"
+    },
+    {
+      "chave": "mata-36",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-36-normal.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/368809280/original.jpeg",
+      "bytes": 89494,
+      "sha256": "228ab13c6694170fbcfd7e852a317118a85aadec91b9cb8af675159f38b8facd"
+    },
+    {
+      "chave": "mata-37",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-37.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/604220704/original.jpg",
+      "bytes": 8286,
+      "sha256": "5e946139824968fc9651c008c28b395ba9ba519c637f85e93cf3bf8deea4423e"
+    },
+    {
+      "chave": "mata-37",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-37-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/604220704/original.jpg",
+      "bytes": 27174,
+      "sha256": "bd928d5559542e9d5c1330ab8a0734a988d4a06114ae8c67f5f56f7cedc82c7d"
+    },
+    {
+      "chave": "mata-37",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-37-casca.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/445883893/original.jpeg",
+      "bytes": 88280,
+      "sha256": "e23055e4714185ac5aed5e951413b7f767409d7921b23ce3bc3e38a76dd98985"
+    },
+    {
+      "chave": "mata-37",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-37-normal.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/445883893/original.jpeg",
+      "bytes": 59622,
+      "sha256": "6563c8287fe79b4b3b0557920debb076a202205efb3b39271807b81f0d545cad"
+    },
+    {
+      "chave": "mata-38",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-38.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/369016480/original.jpeg",
+      "bytes": 10660,
+      "sha256": "bafabebba9f4ac846af3663a5c165dc10d6d7dd87a7bc4aca42531a7d84a6328"
+    },
+    {
+      "chave": "mata-38",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-38-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/369016480/original.jpeg",
+      "bytes": 32926,
+      "sha256": "ee1349c177d2b8d0d3c2f88703317910906cc1f62dc488dae22c797f9e3fa8f4"
+    },
+    {
+      "chave": "mata-38",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-38-casca.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/268483674/original.jpeg",
+      "bytes": 98608,
+      "sha256": "79ac3545762e472926a0c2eb83690ee4839551ed883a742ef9e64974c7bb5f65"
+    },
+    {
+      "chave": "mata-38",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-38-normal.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/268483674/original.jpeg",
+      "bytes": 68698,
+      "sha256": "c633fd1c2af355e4200b810c06405c701bd123658c8ea79b4de91c1d2bac4ce2"
+    },
+    {
+      "chave": "mata-39",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-39.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/565641739/original.jpg",
+      "bytes": 21794,
+      "sha256": "b44af2afa0f8fdd621da8e3ff176e99bbc6b8eccb65b8f276ed3b6694be42f7d"
+    },
+    {
+      "chave": "mata-39",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-39-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/565641739/original.jpg",
+      "bytes": 45164,
+      "sha256": "5589582b75c268e37b22e146998d9f2d38269326ac313fb967c49c19b9eb63c2"
+    },
+    {
+      "chave": "mata-39",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-39-casca.webp",
+      "origem": "casca-sintetica.mjs",
+      "bytes": 115468,
+      "sha256": "8f3d0653079c6c88da8f75c7f6023fe71e4a0e255ba6e1f2873401926326419d"
+    },
+    {
+      "chave": "mata-39",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-39-normal.webp",
+      "origem": "casca-sintetica.mjs",
+      "bytes": 94608,
+      "sha256": "3e27171b425b195b9d11182553e5c96cc2305312fb59cca0982360c06e4d9d6e"
+    },
+    {
+      "chave": "mata-40",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-40.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/409674159/original.jpeg",
+      "bytes": 12076,
+      "sha256": "b420bc6303b29a6d305b57a610d0ee499218f612bd21ebb9d62c46c91619a7c7"
+    },
+    {
+      "chave": "mata-40",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-40-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/409674159/original.jpeg",
+      "bytes": 27618,
+      "sha256": "aad47b7f6e3d69a6d6df8ee0964b3fd99717fc5d461ab108f8279a1a10c699ed"
+    },
+    {
+      "chave": "mata-40",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-40-casca.webp",
+      "origem": "cascas-regionais.mjs",
+      "bytes": 91172,
+      "sha256": "c95abfe9ffb8f617e8702342428e2f8b50e8cb24995cf212bfbe3f7cf5c30219"
+    },
+    {
+      "chave": "mata-40",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-40-normal.webp",
+      "origem": "cascas-regionais.mjs",
+      "bytes": 68952,
+      "sha256": "2b67c3f7b07197b4c882cb0ffd2a99e435147e2dbc0ba732272760b86ae9d62e"
+    },
+    {
+      "chave": "mata-41",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-41.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/593635823/original.jpg",
+      "bytes": 17368,
+      "sha256": "54093d9a72f501df6948bfe0e4fef4f5ce284a2d03e0967a2a0c43d8d59efcd3"
+    },
+    {
+      "chave": "mata-41",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-41-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/593635823/original.jpg",
+      "bytes": 33972,
+      "sha256": "6a76d645b1fa00c4e253537f1f430938ad8468c9282efb4d934a64d44a9ec607"
+    },
+    {
+      "chave": "mata-41",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-41-casca.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/591568571/original.jpg",
+      "bytes": 97950,
+      "sha256": "eef2bec0adb3505566f3bdae68be89aa91c6da8b844208e884d961e1b87ddbdd"
+    },
+    {
+      "chave": "mata-41",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-41-normal.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/591568571/original.jpg",
+      "bytes": 70822,
+      "sha256": "4a9a043ae74da2fd0477f2746bfb604a9a11ba2d1d9c85f57a4626242f0eb7c1"
+    },
+    {
+      "chave": "mata-42",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-42.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/65690636/original.jpg",
+      "bytes": 12182,
+      "sha256": "8584f846055a01d091b4bb7a0100b4d02ab6e1a6a315f7182f3b233ed80d0c13"
+    },
+    {
+      "chave": "mata-42",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-42-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/65690636/original.jpg",
+      "bytes": 41018,
+      "sha256": "14fdc20c4877a9621e275f25abbd687c8305eecd285e1e48214a323d4fa3ed58"
+    },
+    {
+      "chave": "mata-42",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-42-casca.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/274225299/original.jpeg",
+      "bytes": 108368,
+      "sha256": "063b3d3992b21e0e79a0cb08af13159f80cbe2603cf7bf21c7169673b1ace3ef"
+    },
+    {
+      "chave": "mata-42",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-42-normal.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/274225299/original.jpeg",
+      "bytes": 79252,
+      "sha256": "c06e3305b8bc28882e44f2046a5f55aee58c930fdb9110659bf8774215b70f9a"
+    },
+    {
+      "chave": "mata-43",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-43.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/772148375/original.jpg",
+      "bytes": 21258,
+      "sha256": "902ea9ac03fe834d2715cb9d27e165549ef3d613db36759a5729609cce582a72"
+    },
+    {
+      "chave": "mata-43",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-43-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/772148375/original.jpg",
+      "bytes": 41720,
+      "sha256": "417f963652491cf2919446449170a5c2016e754b0c79bee05ce76e6b47586199"
+    },
+    {
+      "chave": "mata-43",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-43-casca.webp",
+      "origem": "casca-sintetica.mjs",
+      "bytes": 105966,
+      "sha256": "64e5a93ba4ff5d687bdbff0531784f515e592936c8f87fd30dbf22e9bff1d21c"
+    },
+    {
+      "chave": "mata-43",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-43-normal.webp",
+      "origem": "casca-sintetica.mjs",
+      "bytes": 72746,
+      "sha256": "0500e4a7361e1f41f121ec95722bb01f4dfb68d1e660d0d81851e1138f6b7c9f"
+    },
+    {
+      "chave": "mata-44",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-44.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/322708248/original.jpeg",
+      "bytes": 12220,
+      "sha256": "a93a37c6a6fe5374091ef739a8c33bc8aa7f9ec179ac6c6f14bac68506851f1c"
+    },
+    {
+      "chave": "mata-44",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-44-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/322708248/original.jpeg",
+      "bytes": 35016,
+      "sha256": "301ed28179c4915f5f668908630217eaa7a3315e39de47aec35c3f7ee89dcbf4"
+    },
+    {
+      "chave": "mata-44",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-44-casca.webp",
+      "origem": "casca-sintetica.mjs",
+      "bytes": 110580,
+      "sha256": "46d29f5db3de71a58e6b97ada9a0c550b3bd8800e5fb872699084bbf61c77614"
+    },
+    {
+      "chave": "mata-44",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-44-normal.webp",
+      "origem": "casca-sintetica.mjs",
+      "bytes": 80308,
+      "sha256": "97de77d59f428a9f08a2dd2b44432fbeb845ef30fdc6f4b6f377607a99241e17"
+    },
+    {
+      "chave": "mata-45",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-45.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/271895486/original.jpeg",
+      "bytes": 15070,
+      "sha256": "bb18ec83cacadefa9860d6adb8fd30a91cf756b6c5ea6add1640c576adca7ab0"
+    },
+    {
+      "chave": "mata-45",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-45-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/271895486/original.jpeg",
+      "bytes": 33664,
+      "sha256": "d01ca3b9c7725c576738137cca3a07df6fa143ae95bf18efd57b52d59b54f4e0"
+    },
+    {
+      "chave": "mata-45",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-45-casca.webp",
+      "origem": "casca-sintetica.mjs",
+      "bytes": 102378,
+      "sha256": "53f64398b72a131151363d82d64911095dada94c91ef2707a3463d9d203d8df5"
+    },
+    {
+      "chave": "mata-45",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-45-normal.webp",
+      "origem": "casca-sintetica.mjs",
+      "bytes": 74948,
+      "sha256": "6de9349b711aceca869691fc47ac5a59622e4a62f0299117a8b34bbef7077a8a"
+    },
+    {
+      "chave": "mata-46",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-46.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/437134590/original.jpeg",
+      "bytes": 14206,
+      "sha256": "0de01094552d8a90a8d61d2d8a4a077d66f9333493b82c9b1319ddd1c2817654"
+    },
+    {
+      "chave": "mata-46",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-46-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/437134590/original.jpeg",
+      "bytes": 30328,
+      "sha256": "243eb077f145c989ff13e426c203b2f552f1cf3f26620542317142c859ff664c"
+    },
+    {
+      "chave": "mata-46",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-46-casca.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/437134572/original.jpeg",
+      "bytes": 127402,
+      "sha256": "d2b68fe803f170c01d82922e9e2608405ff7ae075fdbf2b44f25e54ed1308dbe"
+    },
+    {
+      "chave": "mata-46",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-46-normal.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/437134572/original.jpeg",
+      "bytes": 102154,
+      "sha256": "ab5434f55f1872e8b8bde56ce21c7ef880716dfa1afcaba724957c7624cd9116"
+    },
+    {
+      "chave": "mata-47",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-47.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/208643099/original.jpeg",
+      "bytes": 7398,
+      "sha256": "6b9a0348dacb7e5f56aaec34a207d27b686aeaf8339aed1a04856daf78bbecd0"
+    },
+    {
+      "chave": "mata-47",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-47-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/208643099/original.jpeg",
+      "bytes": 27990,
+      "sha256": "9e69b4b187ac078dd54956732a0e9c59203da3a17bfe41897696b24ad3a8cb29"
+    },
+    {
+      "chave": "mata-47",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-47-casca.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/438375072/original.jpeg",
+      "bytes": 83166,
+      "sha256": "f983e531618af3d9939461ce36919a0f0f8d2d8ab18adea06ecd48190ac95b0e"
+    },
+    {
+      "chave": "mata-47",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-47-normal.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/438375072/original.jpeg",
+      "bytes": 49364,
+      "sha256": "64e1d4e5032563f32e387d0a3f55bd0e9de989e605e90841cfa2bf79985491aa"
+    },
+    {
+      "chave": "mata-48",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-48.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/518357252/original.jpg",
+      "bytes": 10948,
+      "sha256": "25cbd9673e72187f1f80a235e5174b1ab047395de66d5fcc53d3512e6730ed90"
+    },
+    {
+      "chave": "mata-48",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-48-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/518357252/original.jpg",
+      "bytes": 34856,
+      "sha256": "328f323c55b548ad8b5b2533fb19508d7daa9b8d51ffa03dbe5496299222eb52"
+    },
+    {
+      "chave": "mata-48",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-48-casca.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/518357256/original.jpg",
+      "bytes": 87174,
+      "sha256": "041767044fa6f9e696ed10599d7e78aa2b06bb6af7357be7c7086a56abe04554"
+    },
+    {
+      "chave": "mata-48",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-48-normal.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/518357256/original.jpg",
+      "bytes": 56934,
+      "sha256": "dd483ffd2e1876b702690e6b1785b48fa8512d5719ee0c9fcecc5b2366ec8315"
+    },
+    {
+      "chave": "mata-49",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-49.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/424785815/original.jpeg",
+      "bytes": 27956,
+      "sha256": "4090e8ae0438f89729743864e255974580d2e259496022a8b269031df328f374"
+    },
+    {
+      "chave": "mata-49",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-49-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/424785815/original.jpeg",
+      "bytes": 49152,
+      "sha256": "55bac8518978ec8587df56b5c7e9ee39c59d03db224f4ed760b515095d8ee8c2"
+    },
+    {
+      "chave": "mata-49",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-49-casca.webp",
+      "origem": "casca-sintetica.mjs",
+      "bytes": 112426,
+      "sha256": "85ea5a80dadb1e283e3d3c909450127e0f12cec19b2720417f7c8bc7d6dc74b3"
+    },
+    {
+      "chave": "mata-49",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-49-normal.webp",
+      "origem": "casca-sintetica.mjs",
+      "bytes": 97508,
+      "sha256": "40cc512d2dcf0acecdc87da88c49e5cc8d126132b9368fd9bad54aad6b4ae661"
+    },
+    {
+      "chave": "mata-50",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-50.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/341161230/original.jpeg",
+      "bytes": 5112,
+      "sha256": "42819c98cb79220b840a426fb982799693b277ee936d68d27659e90f57320734"
+    },
+    {
+      "chave": "mata-50",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-50-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/341161230/original.jpeg",
+      "bytes": 25238,
+      "sha256": "1e9c31f5c777f887b0c9c87779a42f8e96a6d0f012e3d019953ef1b50d3628f4"
+    },
+    {
+      "chave": "mata-50",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-50-casca.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/591568256/original.jpg",
+      "bytes": 112064,
+      "sha256": "cfd693ac85834543bd523a40695dc2e2a2a42f9f10cfc81eb309237cdbd9124b"
+    },
+    {
+      "chave": "mata-50",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-50-normal.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/591568256/original.jpg",
+      "bytes": 86638,
+      "sha256": "3cf68fac7634ee41beb353819592a2e092bcdc85ee5c23eb86732c7572d95faf"
+    },
+    {
+      "chave": "mata-51",
+      "tipo": "folha",
+      "arquivo": "texturas/mata-51.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/356957211/original.jpeg",
+      "bytes": 17908,
+      "sha256": "7251f5946439fe736543c519b182adfa2775150f632d80b46f351714c1c1a850"
+    },
+    {
+      "chave": "mata-51",
+      "tipo": "ramagem",
+      "arquivo": "texturas/mata-51-ramagem.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/356957211/original.jpeg",
+      "bytes": 36552,
+      "sha256": "332d988f580065e99d811f9f816ffcdafb2a49e50b78fea49006b0cce285fd26"
+    },
+    {
+      "chave": "mata-51",
+      "tipo": "casca",
+      "arquivo": "texturas/mata-51-casca.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/356957213/original.jpeg",
+      "bytes": 121662,
+      "sha256": "a5daa692a14f0fcd8a04e800defa08ac35a79678d3ee2ee506f353aaf4bdf393"
+    },
+    {
+      "chave": "mata-51",
+      "tipo": "normal",
+      "arquivo": "texturas/mata-51-normal.webp",
+      "origem": "https://inaturalist-open-data.s3.amazonaws.com/photos/356957213/original.jpeg",
+      "bytes": 98042,
+      "sha256": "962b450ed76aabee68b1f58d0c7576504865e9087f006f3b1e203b2b4e167fd0"
+    }
+  ]
+}

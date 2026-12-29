@@ -1,0 +1,28 @@
+{
+  "name": "atlantic-forest-3d",
+  "version": "0.2.0",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./index.mjs",
+    "./modelos/*": "./modelos/*",
+    "./texturas/*": "./texturas/*"
+  },
+  "peerDependencies": {
+    "three": "^0.188.0"
+  },
+  "scripts": {
+    "test": "node --test *.test.mjs",
+    "build": "node jardim/build.mjs && node bosque.mjs",
+    "regionais": "node creditar-regionais.mjs && node gerar-regionais.mjs",
+    "preview": "vite preview --outDir site --host 127.0.0.1"
+  },
+  "description": "Three.js models of 42 plants from Brazil’s Atlantic Forest",
+  "license": "SEE LICENSE IN LICENSING.md",
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "rolldown": "^1.5.1",
+    "three": "0.188.0",
+    "vite": "8.4.5"
+  }
+}

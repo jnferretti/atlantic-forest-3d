@@ -1,0 +1,11 @@
+node_modules/
+site/
+.DS_Store
+*.tgz
+*.zip
+.env*
+*.pem
+*.key
+
+/tmp/
+/jardim/.temp.mjs

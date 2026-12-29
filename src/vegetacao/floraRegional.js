@@ -1,0 +1,76 @@
+// Páginas impressas do encarte 2. Registros regionais, sem inferência de coleta em Garuva.
+const plano = 'https://www.joinville.sc.gov.br/wp-content/uploads/2016/07/Plano-de-manejo-da-%C3%81rea-de-Relevante-Interesse-Ecol%C3%B3gico-ARIE-do-Morro-do-Boa-Vista.pdf';
+const diagnostico = 'https://intranet.joinville.sc.gov.br/public/prefeituradigital/servicos/anexos/item2.pdf#page=39';
+
+function arvore(perfilMata, nome, taxon, familia, pagina, observar, curiosidade) {
+  return {
+    perfilMata, nome, taxon, familia, observar, curiosidade,
+    fonte: pagina ? 'Plano de manejo da ARIE do Morro do Boa Vista, Joinville, encarte 2, p. ' + pagina
+      : 'Prefeitura de Joinville, diagnóstico ambiental, item 2, Floresta Ombrófila Densa',
+    url: pagina ? plano : diagnostico,
+    coleta: 'Referência regional de Joinville, SC. A fonte não comprova coleta em Garuva.'
+  };
+}
+
+export const floraRegional = [
+  arvore(32, 'Laranjeira-do-mato', 'Sloanea guianensis', 'Elaeocarpaceae', 59,
+    'Siga o tronco até a abertura dos galhos principais.',
+    'Em Joinville, suas copas alcançam o alto da floresta tanto nas encostas baixas quanto nas montanhas.'),
+  arvore(33, 'Tanheiro-de-folha-miúda', 'Alchornea glandulosa', 'Euphorbiaceae', 60,
+    'Compare o tamanho das lâminas com as do outro tanheiro do jardim.',
+    'Duas espécies de Alchornea dividem o dossel da mata de encosta da região.'),
+  arvore(34, 'Canela-preta', 'Ocotea catharinensis', 'Lauraceae', 59,
+    'Observe quanto do tronco fica livre abaixo da copa.',
+    'As canelas estão entre as árvores que mais sofreram com a exploração seletiva de madeira nas encostas.'),
+  arvore(35, 'Canela-broto', 'Cryptocarya moschata', 'Lauraceae', 59,
+    'Contorne a copa e acompanhe as sobreposições das folhas.',
+    'O plano de Joinville também chama esta árvore de canela-nhotinga na descrição da floresta montana.'),
+  arvore(36, 'Bicuíba', 'Virola bicuhyba', 'Myristicaceae', 59,
+    'Procure os diferentes andares dos ramos ao longo do tronco.',
+    'Na mata submontana de Joinville, a bicuíba alcança o mesmo estrato das grandes canelas.'),
+  arvore(37, 'Bacupari', 'Garcinia gardneriana', 'Clusiaceae', 59,
+    'Compare a altura da copa com a da bicuíba.',
+    'Na encosta, cresce sob as copas mais altas. Também aparece no sub-bosque da floresta montana.'),
+  arvore(38, 'Cincho', 'Sorocea bonplandii', 'Moraceae', 59,
+    'Veja como a luz atravessa os intervalos entre os ramos.',
+    'Parente das figueiras, o cincho faz parte da camada de árvores abaixo do dossel.'),
+  arvore(39, 'Canela-amarela', 'Ocotea aciphylla', 'Lauraceae', null,
+    'Observe o afilamento das folhas em direção à ponta.',
+    'É uma das várias espécies de canela descritas para a Floresta Ombrófila Densa de Joinville.'),
+  arvore(40, 'Canela-garuva', 'Nectandra oppositifolia', 'Lauraceae', 60,
+    'Compare a silhueta desta canela com a da canela-preta.',
+    'O plano de manejo de Joinville registra o nome popular garuva entre as árvores do dossel montano.'),
+  arvore(41, 'Pindabuna', 'Duguetia lanceolata', 'Annonaceae', 60,
+    'Acompanhe a curva das folhas estreitas nas extremidades dos ramos.',
+    'Esta parente da graviola alcança a parte alta da floresta de montanha.'),
+  arvore(42, 'Baguaçu', 'Magnolia ovata', 'Magnoliaceae', null,
+    'Compare a largura das folhas com a da pindabuna.',
+    'O plano do Morro do Boa Vista cita esta magnólia em locais úmidos sob o nome antigo Talauma ovata.'),
+  arvore(43, 'Seca-ligeiro', 'Pera glabrata', 'Peraceae', 61,
+    'Veja a distribuição da folhagem entre o centro e a borda da copa.',
+    'Na floresta montana de Joinville, aparece também como arvoreta à sombra das árvores maiores.'),
+  arvore(44, 'Guamirim', 'Myrcia glabra', 'Myrtaceae', 56,
+    'Observe os pequenos grupos de folhas nas pontas dos galhos.',
+    'É uma das mirtáceas que o plano de manejo associa às planícies úmidas de Joinville.'),
+  arvore(45, 'Figueira-mata-pau', 'Coussapoa microcarpa', 'Urticaceae', 57,
+    'Examine a base do tronco de vários ângulos.',
+    'Apesar do nome popular, pertence à família das urtigas. O plano a descreve nas florestas próximas ao mar.'),
+  arvore(46, 'Maria-mole', 'Guapira opposita', 'Nyctaginaceae', 57,
+    'Observe os espaços de céu que aparecem ao girar a copa.',
+    'Em Joinville, a espécie aparece tanto na descrição da mata litorânea quanto na da restinga.'),
+  arvore(47, 'Clúsia', 'Clusia criuva', 'Clusiaceae', 57,
+    'Veja a largura das folhas e a forma de suas pontas.',
+    'Conhecida também como mangue-de-formiga, esta parente do bacupari cresce na mata da planície costeira.'),
+  arvore(48, 'Baga-de-pombo', 'Byrsonima ligustrifolia', 'Malpighiaceae', 57,
+    'Compare a largura da copa com a da clúsia.',
+    'Na mesma planície, o nome baga-de-pombo também designa Allophylus edulis, de outra família.'),
+  arvore(49, 'Capororoca', 'Myrsine umbellata', 'Primulaceae', 57,
+    'Acompanhe a distribuição das folhas do interior do ramo até a ponta.',
+    'A capororoca aparece ao lado da clúsia e da maria-mole na descrição das matas próximas ao mar.'),
+  arvore(50, 'Peroba-vermelha', 'Aspidosperma olivaceum', 'Apocynaceae', null,
+    'Compare a espessura do tronco com a dos ramos mais altos.',
+    'A madeira da peroba foi muito explorada na Floresta Ombrófila Densa catarinense.'),
+  arvore(51, 'Canela-lanceolada', 'Nectandra lanceolata', 'Lauraceae', null,
+    'Siga o contorno alongado da folha da base até a ponta.',
+    'O diagnóstico regional também usa o nome canela-amarela para esta espécie e para Ocotea aciphylla.')
+];
