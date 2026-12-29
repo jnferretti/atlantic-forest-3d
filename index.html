@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jardim Botânico · Mata Atlântica</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-D56M5EfN.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-vh7FEGCS.css">
+</head>
+<body>
+<header>
+  <div class="marca"><svg viewBox="0 0 42 46" width="39" height="43" fill="currentColor" aria-hidden="true"><path d="M21 42Q19 24 31 5Q22 27 23 42M23 25Q2 24 4 6Q22 11 23 25M24 31Q25 15 41 14Q39 28 24 31M20 36Q5 37 1 23Q16 23 20 36M25 16Q17 7 25 0Q31 6 25 16"/></svg>Mata Atlântica</div>
+  <span class="sub">Jardim Botânico Virtual</span>
+  <span class="local"><i data-i="pin"></i>Garuva, SC</span>
+  <button id="ajuda"><i data-i="help"></i><span>Como explorar</span></button>
+</header>
+<main>
+  <section id="palco" aria-label="Visor tridimensional">
+    <canvas tabindex="0" aria-label="Modelo 3D da planta. Arraste para girar e use a roda para aproximar."></canvas>
+    <img id="previa" alt="">
+    <div class="luz barra" role="group" aria-label="Iluminação">
+      <button data-luz="dia"><i data-i="sun"></i>Dia</button><button data-luz="tarde"><i data-i="dusk"></i>Tarde</button><button data-luz="estudio"><i data-i="bulb"></i>Estúdio</button>
+    </div>
+    <button id="ampliar" title="Expandir visor" aria-label="Expandir visor"><i data-i="expand"></i></button>
+    <div class="base">
+      <div id="aviso" role="status"></div>
+      <div class="barra cameras" role="group" aria-label="Câmera">
+        <button data-vista="inteira"><i data-i="frame"></i>Inteira</button><button data-vista="folha"><i data-i="zoom"></i>Detalhe</button><button data-vista="livre"><i data-i="orbit"></i>Livre</button>
+      </div>
+    </div>
+  </section>
+  <article>
+    <div class="meta"><span id="numero"></span><div><button id="ant" aria-label="Espécie anterior"><i data-i="left"></i></button><button id="prox" aria-label="Próxima espécie"><i data-i="right"></i></button></div></div>
+    <h1 aria-live="polite"></h1><em id="taxon"></em>
+    <div class="tags"><span id="familia"></span><span id="forma"></span></div>
+    <p id="revisao" hidden></p>
+    <section><h2><i data-i="eye"></i>O que observar</h2><p id="observar"></p></section>
+    <section><h2><i data-i="leaf"></i>Você sabia?</h2><p id="curiosidade"></p></section>
+    <details id="comparacao" hidden><summary>Comparar com a foto</summary>
+      <img alt=""><a target="_blank" rel="noopener"></a>
+    </details>
+    <details><summary>Como sabemos?</summary><p id="coleta"></p><p id="limites"></p><p id="referencia-casca" hidden></p><a id="fonte" target="_blank" rel="noopener"></a></details>
+    <a id="baixar" download><i data-i="down"></i>Baixar modelo 3D <small>GLB</small></a>
+    <div class="credito"><a href="./CREDITOS.md" download>Créditos</a> · <a href="./LICENSING.md" download>Licenças</a> · <a href="./bosque.html">Explorar o bosque</a></div>
+  </article>
+  <nav aria-label="Coleção de plantas"><button id="colecao" aria-haspopup="dialog"><i data-i="grid"></i><span>Coleção<small></small></span></button><div id="faixa"></div></nav>
+</main>
+<dialog><form method="dialog"><button aria-label="Fechar"><i data-i="close"></i></button></form><h2>Como explorar</h2><p>Arraste a planta para girar. Use a roda do mouse ou a pinça com dois dedos para aproximar.</p><p>Em <b>Livre</b>, arraste com o botão direito ou com dois dedos para mover a câmera. Selecione <b>Inteira</b> para voltar ao início.</p><p>Experimente outra luz para ver o relevo. Abra a coleção para buscar por nome ou família. Use as setas do teclado para trocar de espécie e Esc para sair do visor ampliado.</p><p>As plantas são representações digitais. Confira os registros de coleta em “Como sabemos?” e mantenha os créditos junto dos modelos.</p></dialog>
+<dialog id="galeria" aria-labelledby="titulo">
+<form method="dialog"><button aria-label="Fechar coleção"><i data-i="close"></i></button></form>
+<h2 id="titulo">Coleção da Mata Atlântica</h2>
+<div class="filtros"><input type="search" id="busca" placeholder="Buscar nome ou família" aria-label="Buscar nome ou família" autofocus><select id="grupo" aria-label="Grupo de plantas"><option value="">Todos os grupos</option><option value="novas">Novas árvores</option><option>Árvores</option><option>Palmeiras</option><option>Sub-bosque</option></select></div>
+<p role="status" id="contagem"></p><div id="grade"></div>
+</dialog>
+</body></html>
